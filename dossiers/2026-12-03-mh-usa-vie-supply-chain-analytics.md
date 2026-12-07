@@ -65,11 +65,11 @@ Hello, I am applying for the Supply Chain Analytics VIE at Moët Hennessy USA (M
 At Dior I already do the core of this role: I gathered supply chain users' needs and built the Power BI dashboards and KPIs they use on three sites, with data checks and a Dev/Test/Prod cycle. I want to learn how a Wines & Spirits supply chain runs in the US, through the Control Tower and the IBP and S/4HANA projects.
 
 ## Questions avant envoi
-- Lettre de recommandation : version finale sans champ à compléter, mais elle parle au nom de Peggy Lapeyronie. Elle doit la valider et la signer (ou l'envoyer elle-même) avant que tu la joignes.
-- Éligibilité VIE : l'offre vise les 21–28 ans de l'Espace économique européen. Vérifie ton âge à la date de départ.
-- Envoi : offre du groupe LVMH, c'est toi qui postules (réf. MHUS01340).
+- Aucune. Éligibilité VIE confirmée par David le 7/12. Offre du groupe LVMH : David postule lui-même (réf. MHUS01340).
 
 ## Mise à jour du 2026-12-07 (dossier prêt à envoyer)
 - Portfolio, page Dior : Power Automate et Power Apps retirés (absents du profil maître), remplacés par Excel / VBA ; puce 3 reformulée : « Dev / Test / Prod cycle, access rights and governance management for 50+ key users. »
 - Lettre de recommandation : paragraphe « à compléter » et mentions « [phone to add] » retirés ; contacts manager et RH conservés (emails), comme demandé par l'offre aux candidats internes. Fichier renommé sans « DRAFT ».
 - PDF de l'offre reçu le 7/12 : même offre (MHUS01340), aucun changement.
+- Peggy Lapeyronie ne fera pas de lettre de recommandation : la lettre rédigée en son nom est supprimée. À la place, une page « Internal application – Manager and HR contact details » signée par David donne les coordonnées de la manager et de la RH, comme le demande l'offre aux candidats internes.
+- Dossier complet en un seul PDF (13 pages) : CV, lettre de motivation, page des contacts, portfolio. Les fichiers séparés sont aussi fournis.
