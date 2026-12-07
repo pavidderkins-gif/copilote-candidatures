@@ -73,3 +73,4 @@ At Dior I already do the core of this role: I gathered supply chain users' needs
 - PDF de l'offre reçu le 7/12 : même offre (MHUS01340), aucun changement.
 - Peggy Lapeyronie ne fera pas de lettre de recommandation : la lettre rédigée en son nom est supprimée. À la place, une page « Internal application – Manager and HR contact details » signée par David donne les coordonnées de la manager et de la RH, comme le demande l'offre aux candidats internes.
 - Dossier complet en un seul PDF (13 pages) : CV, lettre de motivation, page des contacts, portfolio. Les fichiers séparés sont aussi fournis.
+- Page des contacts complétée à la demande de David : références Nicolas Bouchet (Industrial Supply Chain Director, Dior) et Mathilde Goutille (Présidente, Cogeco), en plus de la manager et de la RH. Titre : « Internal application – Manager, HR and references ».
