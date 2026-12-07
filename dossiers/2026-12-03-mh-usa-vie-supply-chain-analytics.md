@@ -65,8 +65,11 @@ Hello, I am applying for the Supply Chain Analytics VIE at Moët Hennessy USA (M
 At Dior I already do the core of this role: I gathered supply chain users' needs and built the Power BI dashboards and KPIs they use on three sites, with data checks and a Dev/Test/Prod cycle. I want to learn how a Wines & Spirits supply chain runs in the US, through the Control Tower and the IBP and S/4HANA projects.
 
 ## Questions avant envoi
-- Lettre de recommandation : c'est un brouillon au nom de Peggy Lapeyronie (ta tutrice). Elle doit le relire, ajouter ses observations personnelles et ses numéros (et ceux de Mathurine Moreau), puis le signer. Si ton manager « officiel » est Nicolas Bouchet plutôt que Peggy, dis-le-moi et j'adapte.
+- Lettre de recommandation : version finale sans champ à compléter, mais elle parle au nom de Peggy Lapeyronie. Elle doit la valider et la signer (ou l'envoyer elle-même) avant que tu la joignes.
 - Éligibilité VIE : l'offre vise les 21–28 ans de l'Espace économique européen. Vérifie ton âge à la date de départ.
-- Date de début du VIE non indiquée : la lettre dit « available from February 2027 ».
-- Portfolio, page Dior : elle cite Power Automate et Power Apps, qui ne figurent pas dans ton profil maître. Confirme que tu les as utilisés chez Dior, sinon je retire la mention.
-- Le passage de l'offre sous « Control Tower animation » est en partie caché sur ta capture : envoie-moi le texte complet si tu veux que la lettre en parle plus précisément.
+- Envoi : offre du groupe LVMH, c'est toi qui postules (réf. MHUS01340).
+
+## Mise à jour du 2026-12-07 (dossier prêt à envoyer)
+- Portfolio, page Dior : Power Automate et Power Apps retirés (absents du profil maître), remplacés par Excel / VBA ; puce 3 reformulée : « Dev / Test / Prod cycle, access rights and governance management for 50+ key users. »
+- Lettre de recommandation : paragraphe « à compléter » et mentions « [phone to add] » retirés ; contacts manager et RH conservés (emails), comme demandé par l'offre aux candidats internes. Fichier renommé sans « DRAFT ».
+- PDF de l'offre reçu le 7/12 : même offre (MHUS01340), aucun changement.
