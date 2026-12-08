@@ -1,6 +1,12 @@
-# Fiche de révision — Wavestone, BU Financial Services · entretien du 08/12 après-midi
+# Fiche de révision — Wavestone, BU Financial Services · 2e entretien
 
-> Je n'ai ni l'invitation ni le nom de ton interlocuteur (le mail est sans doute sur ta boîte ENSAM). Hypothèse : 2e tour avec un manager ou un associé, avec une étude de cas. Adapte la partie 5 si ce n'est pas le cas.
+**Lundi 8 décembre à 17 h · Teams** (lien dans le mail de Gauthier Bordellès-Viala)
+**Avec : Lucie Blatt, Manager BU FS.**
+**Ce qui est attendu (selon l'invitation) :**
+1. une **mise en situation en live, construite à partir d'une de ses missions passées** ;
+2. **un premier niveau de connaissance de la BU, de ses sujets et de ses enjeux** (parties 1 et 4).
+
+Le booklet BU FS et la vidéo de Louise sont recommandés : relis au moins le booklet avant 17 h.
 
 ---
 
@@ -65,9 +71,29 @@
 
 ---
 
-## 5. Méthode pour une étude de cas
+## 5. Méthode pour la mise en situation
 
-### Les 6 étapes (environ 30 min ; annonce-les à voix haute)
+### Ce qui t'attend
+Ce ne sera pas un cas de cabinet de stratégie avec beaucoup de calcul. Lucie va te raconter une mission réelle (« un client bancaire nous a demandé de… ») et te demander ce que tu ferais **en tant que consultant**. Elle évalue ta façon de cadrer, de structurer, de poser des questions et de proposer une démarche concrète, plus que la « bonne réponse ».
+
+### La trame « démarche de mission » (à dérouler à voix haute)
+1. **Contexte et enjeux** : reformule, puis demande pourquoi maintenant (régulation, coûts, concurrence, nouveau dirigeant ?) et quel est le sponsor.
+2. **Objectifs et critères de succès** : ce que le client veut obtenir, chiffré si possible, et à quelle échéance.
+3. **Périmètre** : quels métiers, entités, pays, systèmes ? Qu'est-ce qui est hors périmètre ?
+4. **Démarche en 3 phases** :
+   - **Diagnostic** : entretiens, analyse des processus et des données, état des lieux.
+   - **Cible** : scénarios, critères de choix, recommandation.
+   - **Feuille de route** : quick wins, chantiers, jalons, budget.
+5. **Livrables** : note de cadrage, cartographie et diagnostic, comparatif des scénarios, feuille de route, support de comité de pilotage.
+6. **Gouvernance** : sponsor, comité de pilotage mensuel, points hebdomadaires avec l'équipe projet, interlocuteurs métiers et IT.
+7. **Risques et points d'attention** : disponibilité des métiers, qualité des données, contraintes réglementaires, adoption.
+8. **Ton rôle de junior dans cette mission** : préparer et conduire des entretiens, analyser les données, produire les supports, tenir le plan d'action. C'est une bonne occasion de citer Dior ou Cogeco.
+
+**Questions utiles pendant la mise en situation :** « Qui est le sponsor ? », « Qu'est-ce qui a déjà été tenté ? », « Quelles contraintes de calendrier ou de régulation ? », « Comment le client mesurera-t-il le succès ? », « Et finalement, qu'avez-vous recommandé ? » (cette dernière question montre ta curiosité, à poser à la fin).
+
+### Si elle te pose un vrai cas chiffré
+
+#### Les 6 étapes (annonce-les à voix haute)
 
 1. **Reformuler et clarifier (2-3 min).** « Si je comprends bien, le client est…, son objectif est…, à horizon… » Pose 2 ou 3 questions : quel objectif chiffré ? quel périmètre (pays, métiers) ? quelles contraintes (budget, régulation, délai) ? qu'est-ce qui a déjà été tenté ?
 2. **Demander 1 minute pour structurer**, puis présenter un **arbre de problèmes** sur papier : 3 ou 4 branches qui ne se recouvrent pas et couvrent tout le sujet (MECE).
@@ -76,7 +102,7 @@
 5. **Faire la synthèse en commençant par la réponse** (pyramide de Minto) : « Je recommande X, pour trois raisons : 1…, 2…, 3… »
 6. **Risques et prochaines étapes** : 2 risques (adoption, données, régulation, coût) et un plan simple (quick wins à 3 mois, chantier de fond à 12 mois, indicateurs de suivi).
 
-### Structures prêtes à adapter (cas FS fréquents)
+#### Structures prêtes à adapter (cas FS fréquents)
 
 | Type de cas | Branches de l'arbre |
 |---|---|
@@ -87,18 +113,18 @@
 | **Lancer une offre / entrer sur un marché** | Marché (taille, croissance) · Clients (segments, besoins) · Concurrence · Capacités internes · Économie du projet (investissement, point mort) · Risques |
 | **Estimation (market sizing)** | Population → segment ciblé → taux d'équipement → fréquence × prix. Annonce chaque hypothèse et arrondis. |
 
-### Réflexes de calcul
+#### Réflexes de calcul
 - Arrondis tout de suite et écris les chiffres sur une feuille propre, avec les unités.
 - Rentabilité = Revenus – Coûts ; ROI = gain annuel / investissement ; délai de retour = investissement / gain annuel.
 - Coefficient d'exploitation d'une banque = charges / PNB (plus il est bas, mieux c'est).
 - Pour vérifier un ordre de grandeur, raisonne sur 1 client, puis multiplie.
 
-### Posture
+#### Posture
 - Pense à voix haute et regarde ton interlocuteur. Si tu bloques : « Je reprends ma structure… »
 - Accepte l'indice qu'on te donne : c'est souvent la piste attendue.
 - Fais le lien avec ton expérience quand c'est naturel (« Chez Dior, l'adoption a été le facteur décisif… »), une fois, pas plus.
 
-### Mini-cas pour t'entraîner (15 min, juste avant)
+#### Mini-cas pour t'entraîner (15 min, juste avant)
 « Une banque de détail française veut réduire de 20 % le coût de traitement des demandes de son service client grâce à l'IA générative. Que lui recommandez-vous ? »
 → Clarifier (volume de demandes, canaux, coût actuel, délai) · Arbre « déployer l'IA » · Hypothèse (les 5 motifs de demande les plus fréquents représentent l'essentiel du volume) · Calcul (par exemple 1 M de demandes × 8 € = 8 M€ ; 20 % = 1,6 M€ à trouver) · Recommandation (agent sur les motifs simples + assistance aux conseillers) · Risques (AI Act, erreurs, satisfaction) et plan en 3 phases.
 
@@ -106,7 +132,9 @@
 
 ## 6. Questions à poser (choisis-en 3 selon ton interlocuteur)
 
-**À un manager ou un associé :**
+**À Lucie (manager) :**
+- Sur la mission de la mise en situation : qu'avez-vous recommandé au client, et qu'est-ce qui a été le plus difficile ?
+- Comment est organisée une équipe de mission chez vous, et que fait concrètement un junior au quotidien ?
 - Quels sont aujourd'hui les sujets qui occupent le plus la BU FS chez vos clients : IA, réglementation (DORA, AI Act), transformation des SI ?
 - Avec l'objectif de 24-25 % du chiffre d'affaires dans l'IA, comment cela se traduit-il concrètement dans les missions d'un junior en FS ?
 - Qu'est-ce qui distingue un consultant junior qui réussit sa première année chez vous ?
