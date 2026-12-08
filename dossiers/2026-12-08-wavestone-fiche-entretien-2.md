@@ -1,0 +1,126 @@
+# Fiche de révision — Wavestone, BU Financial Services · entretien du 08/12 après-midi
+
+> Je n'ai ni l'invitation ni le nom de ton interlocuteur (le mail est sans doute sur ta boîte ENSAM). Hypothèse : 2e tour avec un manager ou un associé, avec une étude de cas. Adapte la partie 5 si ce n'est pas le cas.
+
+---
+
+## 1. Les chiffres à avoir en tête (vérifiés le 08/12)
+
+| Sujet | À retenir |
+|---|---|
+| CA 2025/26 | 954 M€ |
+| 1er semestre 2026/27 (avril-sept.), publié le 2/12 | CA 457,2 M€, stable ; 2e trimestre +2 % (230,2 M€) ; **taux d'activité 72 %** (point bas 71 % au T1) ; marge opérationnelle récurrente 9,1 % (10,3 % un an plus tôt) |
+| Objectif 2026/27 | marge opérationnelle récurrente entre 11 et 13 % ; priorité du 2e semestre : rétablir la performance |
+| IA | 24 % du CA du semestre (17 % en 2025/26) ; ~100 M€ d'OPEX prévus pour accélérer l'IA ; spécialisation Microsoft Copilot |
+| Plan stratégique | **« Lead the shift » (Wave2030)** : 1,4 Md€ de CA et 14 à 16 % de marge en 2030 ; devenir un partenaire de référence de la transformation par l'IA |
+| Direction | Depuis le 1/08/2026 : Pascal Imbert (fondateur) reste DG, avec Karsten Höppner et Benoît Darde comme DG délégués ; la passation à Höppner est reportée |
+
+**Comment t'en servir :** une phrase, pas un exposé. Par exemple : « J'ai vu que l'IA pesait 24 % du chiffre d'affaires au premier semestre et que c'est le cœur de Lead the shift. C'est aussi ce qui m'attire. » Ne commente pas la baisse de marge, sauf s'ils en parlent.
+
+---
+
+## 2. Ton pitch (60 secondes, inchangé, à dire sans lire)
+
+« Je suis ingénieur Arts et Métiers et diplômé du Master of Entrepreneurship and Innovation de l'UQ Business School, avec une mineure Business Analytics. Aujourd'hui, je suis en stage chez Parfums Christian Dior. J'y ai construit seul, de A à Z, un outil Power BI qui suit la production de tous les nouveaux produits sur trois sites : une quinzaine de tableaux de bord sur des données SAP, SharePoint et Excel, plus de 50 utilisateurs jusqu'au directeur supply chain industrielle, et au moins 1 h 30 gagnée à chaque lancement. En parallèle, en indépendant, j'ai construit l'outil de trésorerie consolidée d'une holding et de ses dix filiales. Ce qui me plaît, c'est de comprendre un besoin métier et de le transformer en outil fiable. Le conseil en Financial Services, c'est exactement ça, chez des clients où la donnée est au cœur des décisions. »
+
+**Ajout pour ce 2e tour (10 secondes) :** « Depuis notre premier échange, j'ai suivi vos résultats semestriels et le plan Lead the shift. La place que prend l'IA confirme mon envie de rejoindre la BU FS. »
+
+---
+
+## 3. Questions probables et réponses (format STAR)
+
+| Question | Histoire | Chute à placer |
+|---|---|---|
+| Un projet de bout en bout | **Dior.** S : consolidation manuelle SAP / SharePoint / Excel à chaque lancement. T : un outil fiable, construit seul. A : ~15 tables de référence (jusqu'à 1 M de lignes), cycle Dev / Test / Prod, gestion des accès. R : 50+ utilisateurs sur 3 sites, 1 h 30 gagnée par lancement. | « J'ai appris à cadrer avant de construire. » |
+| Une expérience proche de la finance | **Cogeco** : trésorerie consolidée d'une holding et de 10 filiales (Excel VBA + Power BI), tableaux de bord pour la direction et les banques, de la proposition à la livraison. **Courlancy** (via la Junior-Entreprise) : refonte du calcul des salaires, 10 900 employés, 34 M€ de masse salariale, écarts entre ancien et nouveau modèle rapprochés, reporting mensuel à la direction. | « La donnée financière ne pardonne pas l'approximation. » |
+| Un désaccord avec un client ou un utilisateur | Dior : un retour utilisateur qui t'a fait changer l'outil. **Prépare l'exemple précis : il ne figure pas dans ton profil.** | Écouter, reformuler, proposer, mesurer. |
+| Une erreur | Choisis une vraie erreur, corrigée et suivie d'un process (par exemple un contrôle ajouté). **À préparer toi-même.** | Ce que tu fais différemment aujourd'hui. |
+| Pourquoi le conseil ? | La variété des clients et des sujets, apprendre vite. Tu y as déjà goûté avec la Junior-Entreprise (Courlancy) et Cogeco. | |
+| Pourquoi Wavestone et pourquoi FS ? | Cabinet indépendant, axe IA (24 % du CA) qui rejoint tes projets sous Claude Code (Trezo, serveur MCP), intérêt fort pour la banque et la finance, et le 1er échange qui s'est bien passé. | |
+| Forces / axes de progrès | Forces : autonomie de bout en bout, rigueur sur la donnée, bilingue FR/EN. Axe : expérience bancaire encore limitée, compensée par la curiosité (Trezo, synchronisation bancaire DSP2). | Ne jamais inventer d'expérience bancaire. |
+| Où te vois-tu dans 3 à 5 ans ? | Consultant confirmé en FS, référent sur des sujets data et IA, capable de mener un lot de mission. | |
+| Autres processus ? | Réponds honnêtement : « Oui, j'ai une proposition d'un autre cabinet. » **Ne donne le montant que si on te le demande, et ne dis « Wavestone est mon premier choix » que si c'est vrai.** | |
+| Prétentions salariales | Si on te le demande, renvoie à ta fiche de négociation (offre Oresys : 3 500 € bruts × 12, package ~49 k€). Donne une fourchette, pas un chiffre unique. | |
+
+---
+
+## 4. Remarques à placer (montrer que tu as réfléchi)
+
+1. **IA en banque et assurance** : le passage des POC à la production est le vrai sujet (gouvernance, qualité des données, conformité à l'AI Act). Fais le lien avec Dior : un outil n'a de valeur que s'il est utilisé, et l'adoption se gère.
+2. **La qualité de la donnée d'abord** : chez Dior comme chez Courlancy, le plus long a été de fiabiliser les données sources. C'est vrai aussi pour le reporting réglementaire bancaire.
+3. **Bilinguisme** : utile après le rapprochement avec Q_PERIOR, avec des clients et des équipes en Allemagne, en Suisse et au Royaume-Uni. Ne dis pas que tu parles allemand.
+4. **Disponibilité** : février 2027 (fin de stage Dior le 15/01).
+
+**Thèmes Financial Services à connaître à l'oral (une phrase chacun) :**
+- **DORA** : résilience opérationnelle numérique, applicable depuis janvier 2025.
+- **AI Act** : obligations selon le niveau de risque ; le scoring de crédit est classé à haut risque.
+- **CRR3** : finalisation de Bâle III dans l'UE, applicable depuis 2025.
+- **IFRS 17 et Solvabilité II** côté assurance.
+- **Virements instantanés** : règlement européen.
+- **ESG / CSRD**.
+
+---
+
+## 5. Méthode pour une étude de cas
+
+### Les 6 étapes (environ 30 min ; annonce-les à voix haute)
+
+1. **Reformuler et clarifier (2-3 min).** « Si je comprends bien, le client est…, son objectif est…, à horizon… » Pose 2 ou 3 questions : quel objectif chiffré ? quel périmètre (pays, métiers) ? quelles contraintes (budget, régulation, délai) ? qu'est-ce qui a déjà été tenté ?
+2. **Demander 1 minute pour structurer**, puis présenter un **arbre de problèmes** sur papier : 3 ou 4 branches qui ne se recouvrent pas et couvrent tout le sujet (MECE).
+3. **Poser une hypothèse** : « Mon intuition est que le problème vient surtout de…, je propose de commencer par le vérifier. » En conseil, on avance par hypothèses.
+4. **Analyser et calculer.** Annonce le calcul avant de le faire, arrondis (« environ 10 % »), donne l'ordre de grandeur et vérifie qu'il est plausible. Chaque chiffre doit déboucher sur un « donc… ».
+5. **Faire la synthèse en commençant par la réponse** (pyramide de Minto) : « Je recommande X, pour trois raisons : 1…, 2…, 3… »
+6. **Risques et prochaines étapes** : 2 risques (adoption, données, régulation, coût) et un plan simple (quick wins à 3 mois, chantier de fond à 12 mois, indicateurs de suivi).
+
+### Structures prêtes à adapter (cas FS fréquents)
+
+| Type de cas | Branches de l'arbre |
+|---|---|
+| **Rentabilité en baisse** (banque, assureur) | Revenus (volume × prix / marge d'intérêt / commissions) · Coûts (personnel, IT, immobilier, risque) · Mix clients et produits · Facteurs externes (taux, concurrence, régulation) |
+| **Déployer l'IA / un agent** (service client, back-office, conformité) | Valeur (cas d'usage, gains de temps et de coûts, satisfaction) · Faisabilité (données, SI, sécurité) · Risques (AI Act, RGPD, erreurs, réputation) · Conduite du changement (formation, adoption, nouveaux métiers) · Feuille de route (POC → pilote → industrialisation) |
+| **Projet de transformation / programme** | Cadrage (objectifs, KPIs) · Organisation et gouvernance (sponsor, comitologie) · Processus et outils · Données · Plan et jalons · Risques |
+| **Conformité à une nouvelle réglementation** (DORA, etc.) | Diagnostic des écarts · Impacts (processus, SI, contrats fournisseurs, reporting) · Priorisation par risque · Plan de remédiation · Pilotage et contrôle |
+| **Lancer une offre / entrer sur un marché** | Marché (taille, croissance) · Clients (segments, besoins) · Concurrence · Capacités internes · Économie du projet (investissement, point mort) · Risques |
+| **Estimation (market sizing)** | Population → segment ciblé → taux d'équipement → fréquence × prix. Annonce chaque hypothèse et arrondis. |
+
+### Réflexes de calcul
+- Arrondis tout de suite et écris les chiffres sur une feuille propre, avec les unités.
+- Rentabilité = Revenus – Coûts ; ROI = gain annuel / investissement ; délai de retour = investissement / gain annuel.
+- Coefficient d'exploitation d'une banque = charges / PNB (plus il est bas, mieux c'est).
+- Pour vérifier un ordre de grandeur, raisonne sur 1 client, puis multiplie.
+
+### Posture
+- Pense à voix haute et regarde ton interlocuteur. Si tu bloques : « Je reprends ma structure… »
+- Accepte l'indice qu'on te donne : c'est souvent la piste attendue.
+- Fais le lien avec ton expérience quand c'est naturel (« Chez Dior, l'adoption a été le facteur décisif… »), une fois, pas plus.
+
+### Mini-cas pour t'entraîner (15 min, juste avant)
+« Une banque de détail française veut réduire de 20 % le coût de traitement des demandes de son service client grâce à l'IA générative. Que lui recommandez-vous ? »
+→ Clarifier (volume de demandes, canaux, coût actuel, délai) · Arbre « déployer l'IA » · Hypothèse (les 5 motifs de demande les plus fréquents représentent l'essentiel du volume) · Calcul (par exemple 1 M de demandes × 8 € = 8 M€ ; 20 % = 1,6 M€ à trouver) · Recommandation (agent sur les motifs simples + assistance aux conseillers) · Risques (AI Act, erreurs, satisfaction) et plan en 3 phases.
+
+---
+
+## 6. Questions à poser (choisis-en 3 selon ton interlocuteur)
+
+**À un manager ou un associé :**
+- Quels sont aujourd'hui les sujets qui occupent le plus la BU FS chez vos clients : IA, réglementation (DORA, AI Act), transformation des SI ?
+- Avec l'objectif de 24-25 % du chiffre d'affaires dans l'IA, comment cela se traduit-il concrètement dans les missions d'un junior en FS ?
+- Qu'est-ce qui distingue un consultant junior qui réussit sa première année chez vous ?
+- Comment se décide l'affectation aux missions les premiers mois : staffing central, affinités, secteur ?
+
+**Sur le poste (si ce n'est pas déjà clair) :**
+- Quel est l'intitulé exact du poste et quelles seraient les prochaines étapes du processus ?
+- Quel parcours de formation à l'arrivée (certifications, formations IA) ?
+
+**À éviter :** les questions sur la marge ou le taux d'activité, sauf s'ils abordent le sujet. Si c'est le cas, tu peux demander : « Comment le taux d'activité de 72 % se traduit-il pour un junior qui arrive ? »
+
+---
+
+## 7. Check-list avant l'entretien
+- [ ] Relire le booklet BU FS et ta fiche du 20/11 (ce qui a été dit au 1er tour)
+- [ ] Préparer l'exemple « désaccord avec un utilisateur » et l'exemple « erreur »
+- [ ] Faire le mini-cas une fois, chronométré
+- [ ] Feuille, stylo, calculatrice éteinte (calcul mental attendu), Teams testé
+- [ ] Disponibilité : février 2027
+
+Sources : résultats du 1er semestre 2026/27 (ABC Bourse, Idéal Investisseur), page Wave2030 « Lead the shift » (wavestone.com), annonce Microsoft Copilot (wavestone.com), Fortuneo et Boursedirect sur la direction générale.
