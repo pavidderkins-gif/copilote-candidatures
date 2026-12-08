@@ -1,12 +1,73 @@
 # Fiche de révision — Wavestone, BU Financial Services · 2e entretien
 
-**Lundi 8 décembre à 17 h · Teams** (lien dans le mail de Gauthier Bordellès-Viala)
+**Mardi 8 décembre à 17 h · Teams** (lien dans le mail de Gauthier Bordellès-Viala)
 **Avec : Lucie Blatt, Manager BU FS.**
 **Ce qui est attendu (selon l'invitation) :**
 1. une **mise en situation en live, construite à partir d'une de ses missions passées** ;
 2. **un premier niveau de connaissance de la BU, de ses sujets et de ses enjeux** (parties 1 et 4).
 
 Le booklet BU FS et la vidéo de Louise sont recommandés : relis au moins le booklet avant 17 h.
+
+---
+
+## 0. ⭐ Le retour du 1er entretien et ce qui est attendu ce soir (tes notes)
+
+**Retour sur le 1er entretien :**
+- ✅ Points forts : bonne structure et bonne synthèse (présentation des expériences, liens entre elles) ; bonne valorisation de Dior ; à l'aise à l'oral ; bonne gestion de la pression ; convaincant.
+- ⚠️ À travailler :
+  1. **expliciter tes envies pour les secteurs banque et assurance** ;
+  2. **rebondir : poser plus de questions et faire des liens** ;
+  3. **avoir une posture proactive**.
+
+**Ce soir :** une mise en situation, plus un « fit » comme au 1er entretien. Le sujet : **la transformation des SI des banques et l'IA**. Ce qui sera évalué :
+- **construire une réflexion** ;
+- **avoir une démarche d'investigation** : **des informations sont cachées**, elles ne sortent que si tu poses les bonnes questions ;
+- **être structuré** : annoncer tes idées avant de les développer, utiliser des exemples ;
+- **convaincre comme face à un client** ;
+- **opérationnaliser la transformation** et avoir **une vision claire des étapes**.
+
+### A. Ta réponse à « Pourquoi la banque et l'assurance ? » (le point faible n°1, à dire avec conviction)
+« Trois raisons.
+1. **Ce sont des secteurs où la donnée est le produit lui-même** : un crédit, un contrat d'assurance, un sinistre, ce sont des données et des règles. Ce que j'aime faire, fiabiliser la donnée et en faire des outils de décision, y a un impact direct.
+2. **Ils sont au pied du mur sur l'IA** : passer des expérimentations à l'échelle, avec des SI anciens, une régulation exigeante (DORA, AI Act) et des enjeux de confiance. C'est le défi le plus intéressant aujourd'hui, et c'est votre promesse : en faire des *tech companies*.
+3. **J'y viens par la finance, pas par hasard** : la trésorerie consolidée chez Cogeco, le modèle de paie de 34 M€ chez Courlancy, et Trezo, l'appli de finances personnelles que j'ai construite avec une synchronisation bancaire DSP2. Elle m'a fait comprendre de l'intérieur comment une banque expose ses données. »
+
+Termine par une question, pour être proactif : « Côté assurance, j'ai vu que vous suiviez de près la mutation du secteur (climat, santé-prévention). Quels sujets sont les plus porteurs chez vos clients en ce moment ? »
+
+### B. La démarche d'investigation (pour les informations cachées)
+Avant de proposer quoi que ce soit, **annonce** : « Avant de structurer, j'ai besoin de comprendre quatre choses : le contexte, l'objectif, l'existant et les contraintes. » Puis pose tes questions **une par une**, en notant les réponses :
+1. **Contexte et déclencheur :** « Pourquoi le client lance-t-il ce projet maintenant ? » (nouveau dirigeant, plan stratégique, coûts IT, incident, régulateur, concurrence des néobanques)
+2. **Objectif et succès :** « Qu'attend le sponsor, et comment mesurera-t-il le succès ? » (coûts, délais de mise sur le marché, satisfaction client, conformité)
+3. **Périmètre :** « Quels métiers, quelles entités, quels pays ? Banque de détail ou CIB ? »
+4. **Existant SI et data :** « À quoi ressemble le SI aujourd'hui ? » (core banking ancien, mainframe, dette technique, données dispersées, qualité des données). « Y a-t-il déjà des POC IA ? Qu'est-ce qui a bloqué leur passage à l'échelle ? »
+5. **Organisation :** « Qui porte le sujet : DSI, métiers, data office ? Les équipes ont-elles les compétences ? Existe-t-il une gouvernance IA ? »
+6. **Contraintes :** budget, calendrier, régulation (DORA, AI Act, RGPD, risques tiers et cloud), dépendance fournisseurs, partenaires sociaux.
+7. **Historique :** « Qu'est-ce qui a déjà été tenté et pourquoi cela n'a-t-il pas marché ? » (c'est souvent là que se cache l'information clé)
+
+**Rebondir** (point faible n°2) : après chaque réponse, **reformule et fais un lien** : « Donc le vrai problème n'est pas la technologie mais l'adoption. Ça me rappelle Dior, où… » Si une réponse surprend, creuse-la : « Pourquoi selon vous ? », « Avez-vous des chiffres ? »
+
+### C. Structurer et opérationnaliser : la feuille de route type « transformation SI + IA » d'une banque
+Annonce le plan : « Je propose une démarche en 4 phases. »
+1. **Cadrage et diagnostic (4 à 8 semaines) :** entretiens métiers et DSI ; cartographie des applications et des données ; inventaire des cas d'usage IA ; irritants ; maturité data et IA ; contraintes réglementaires. *Livrables :* diagnostic, cas d'usage priorisés selon une grille valeur / faisabilité / risque.
+2. **Cible et scénarios :** architecture cible (socle data, plateforme IA, API, modernisation du core banking par étapes) ; organisation (data office, gouvernance IA responsable) ; 2 ou 3 scénarios chiffrés (coûts, gains, risques) ; **arbitrage en comité de pilotage**.
+3. **Pilotes (3 à 6 mois) :** 2 ou 3 cas d'usage à forte valeur et à risque maîtrisé (par exemple un assistant pour les conseillers, l'automatisation du traitement des réclamations, l'aide à l'analyse de la conformité ou de la fraude). Les KPIs sont définis avant le lancement.
+4. **Passage à l'échelle et conduite du changement :** industrialisation (MLOps, sécurité, conformité AI Act), feuille de route par vagues, formation et communauté d'utilisateurs, suivi des gains, décommissionnement des anciens outils.
+
+**En continu :** gouvernance (sponsor, comité de pilotage mensuel, comités projets hebdomadaires), gestion des risques, suivi de la valeur.
+
+Termine en convainquant comme face à un client : « Ma recommandation : commencer petit sur 2 cas d'usage visibles, mais avec dès le départ le socle data et la gouvernance qui permettront de passer à l'échelle. Sinon, on accumule les POC sans jamais industrialiser. »
+
+**Exemples à citer** (point « utiliser des exemples ») :
+- **Dior :** des données SAP / SharePoint / Excel consolidées dans un socle unique, un cycle Dev / Test / Prod, 50+ utilisateurs, l'adoption gérée du terrain jusqu'au directeur. C'est un passage à l'échelle en petit.
+- **Courlancy :** ancien et nouveau modèle en parallèle, écarts rapprochés avant la bascule. C'est la logique d'une migration de SI.
+- **Booklet :** assistants IA avec une communauté de créateurs ; pilotage d'un portefeuille IA avec une grille de priorisation ; refonte Front-to-Back avec plus de 150 leviers chiffrés.
+
+### D. Posture proactive (point faible n°3)
+- Prends l'initiative de la structure (« Je propose de… »), sans attendre qu'on te guide.
+- Propose une hypothèse tôt, puis teste-la par tes questions.
+- Fais une synthèse intermédiaire toutes les 5 à 10 minutes : « Si je résume où on en est… »
+- Termine par **ta recommandation et les prochaines étapes**, pas par « voilà ».
+- À la fin : « Qu'avez-vous réellement recommandé au client ? » et « Y a-t-il un point de ma démarche que vous auriez abordé différemment ? »
 
 ---
 
