@@ -15,6 +15,10 @@
 | Plan stratégique | **« Lead the shift » (Wave2030)** : 1,4 Md€ de CA et 14 à 16 % de marge en 2030 ; devenir un partenaire de référence de la transformation par l'IA |
 | Direction | Depuis le 1/08/2026 : Pascal Imbert (fondateur) reste DG, avec Karsten Höppner et Benoît Darde comme DG délégués ; la passation à Höppner est reportée |
 
+**Positionnement de Wavestone :** cabinet de conseil indépendant (fondé et dirigé par Pascal Imbert, coté à Paris). Il se présente comme un cabinet qui combine expertise métier, excellence technologique et connaissance des secteurs. Plus de 6 000 collaborateurs dans 17 pays. Rapprochement en 2023-2024 avec Q_PERIOR, l'un des leaders du conseil en Allemagne, en Suisse et en Autriche. Ambition 2030 : devenir le partenaire de référence des grands comptes pour la transformation par l'IA.
+
+**Positionnement de la BU Financial Services :** 400 à 450 consultants, qui se présentent comme le partenaire privilégié des banques et des assurances dans leurs grands projets de transformation. Terrains d'expertise : banque de détail, CIB (banque de financement et d'investissement), assurance, finance, Financial Sustainability (ESG), résilience opérationnelle, Agile & Operating Model, data / IA / transformation des SI. La gestion d'actifs et de fortune existe dans l'offre du groupe ; c'est à vérifier pour la BU française.
+
 **Comment t'en servir :** une phrase, pas un exposé. Par exemple : « J'ai vu que l'IA pesait 24 % du chiffre d'affaires au premier semestre et que c'est le cœur de Lead the shift. C'est aussi ce qui m'attire. » Ne commente pas la baisse de marge, sauf s'ils en parlent.
 
 ---
