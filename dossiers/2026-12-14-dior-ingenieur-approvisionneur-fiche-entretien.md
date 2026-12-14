@@ -1,17 +1,17 @@
 # Fiche de lecture — Entretien Ingénieur Approvisionneur, Parfums Christian Dior
 
-**Mercredi 16/12/2026** · Saint-Jean-de-Braye, Tour industrielle, salle GIPSY (prends ton PC, le lien Zoom est dans l'invitation)
-**Avec** Julien Morel (Directeur Supply Chain et Logistique) et Sylvana Grabski (DRH Supply Chain / Achats / Développement packaging / Qualité), à distance depuis Kosmo
-**Heure à confirmer** : 11 h dans le corps du mail de Jamila Ben Takkouk, 16 h 30-17 h 30 dans l'invitation. Fais-la confirmer avant mercredi.
+**Avec Nicolas Bouchet**, Industrial Supply Chain Director · Saint-Jean-de-Braye (Orléans)
+**Date et heure** : pas encore dans ton suivi ni dans ton agenda. Donne-les-moi et je les ajoute.
 
 ---
 
 ## 1. Le contexte en 5 lignes
 
 - Parfums Christian Dior, maison du groupe LVMH. Saint-Jean-de-Braye est le plus grand site de production de la Maison, avec Chartres et Pudong (Chine).
-- Le poste a été proposé par **Nicolas Bouchet** (Industrial Supply Chain Director) lors de votre RDV du 19/11 : un **poste opérationnel pour bien démarrer**, avec environ **60 % d'opérationnel et 40 % de développement d'outils** pour la supply chain.
-- Tes interlocuteurs ne sont pas des techniciens Power BI. Julien Morel jugera ta compréhension du métier, Sylvana Grabski ta posture, ta motivation et ton intégration.
+- **C'est Nicolas Bouchet qui t'a proposé ce poste** lors de votre RDV du 19/11 : un **poste opérationnel pour bien démarrer**, avec environ **60 % d'opérationnel et 40 % de développement d'outils** pour la supply chain. Il t'a aussi parlé de « beaucoup d'opportunités » dans la supply chain industrielle du site.
+- **Il te connaît déjà** : il fait partie des utilisateurs de ton outil de suivi des lancements, et il est dans ta liste de références. Ce n'est pas un entretien pour te découvrir. Il veut vérifier que tu as **compris le métier d'approvisionneur**, que tu as **envie de faire de l'opérationnel** (et pas seulement des outils), et voir **comment tu te projettes**.
 - Ton atout unique : tu connais déjà les sites, les données articles, SAP et une partie des équipes.
+- Ton ton : celui de la suite d'une conversation. Reprends ses mots du 19/11 (« poste opérationnel pour bien démarrer », 60/40) et montre que tu y as réfléchi depuis.
 
 ## 2. Le poste en 5 points (résumé de l'offre)
 
@@ -110,7 +110,12 @@ S : pas d'outil commun pour suivre les besoins des nouveaux produits sur 3 sites
 
 **g) « Comment travaillez-vous avec des interlocuteurs variés ? »** → Cogeco : relation client complète (proposition, devis, planning, livraison). Babylon : responsable de section sur des événements de plus de 600 couverts, formation des nouvelles recrues.
 
-**h) Pour Sylvana Grabski (RH)** : tes forces (autonomie, porter un projet de bout en bout, faire le lien entre métier et technique) et un axe de progrès honnête (pas encore d'expérience de négociation fournisseur : tu comptes apprendre auprès des acheteurs et des approvisionneurs seniors).
+**h) « Vous êtes un profil outils : êtes-vous prêt à faire de l'opérationnel au quotidien ? »** (sa question la plus probable)
+Oui, et c'est ce que tu cherches : des outils utiles se construisent quand on vit le métier. Passer par l'opérationnel te donnera la légitimité et la connaissance terrain pour que les 40 % d'outils servent vraiment l'équipe.
+
+**i) « Forces et axe de progrès ? »** Forces : autonomie, porter un projet de bout en bout, faire le lien entre métier et technique. Axe de progrès honnête : tu n'as pas encore d'expérience de négociation fournisseur et tu comptes apprendre auprès des acheteurs et des approvisionneurs seniors.
+
+**j) « Qu'avez-vous retenu de notre échange du 19/11 ? »** Le format 60/40, l'idée de démarrer par l'opérationnel, les opportunités de la supply chain industrielle du site. Montre ce que tu as appris depuis : relis le § 3.
 
 ---
 
@@ -121,7 +126,9 @@ S : pas d'outil commun pour suivre les besoins des nouveaux produits sur 3 sites
 - Sur quels indicateurs l'approvisionneur est-il évalué (OTIF, couverture, stock obsolète, destructions évitées) ?
 - Comment se déroulent aujourd'hui les revues charge/capacité avec les fournisseurs, notamment avant les pics de fin d'année ?
 - Comment l'équipe gère-t-elle les fins de vie et les flux alternatifs depuis l'interdiction de destruction des invendus ?
-- Pour Sylvana Grabski : comment se passent l'intégration et la formation d'un jeune approvisionneur (binôme, parcours) ?
+- Comment voyez-vous l'évolution du poste à 2-3 ans : vers le pilotage supply chain, les achats, les outils ?
+- Avec qui serais-je en binôme pour apprendre le métier au démarrage ?
+- Quelle est la prochaine étape du processus, et avec qui (RH, autres managers) ?
 
 ---
 
@@ -150,8 +157,9 @@ S : pas d'outil commun pour suivre les besoins des nouveaux produits sur 3 sites
 - **Pas d'expérience de négociation ni de pilotage fournisseur** : montre comment tu raisonnerais (§ 5 c, d) plutôt que de prétendre l'avoir fait.
 - **Disponibilité** : début février 2027, à la fin du stage (15 janvier).
 - **Prétentions** (si on te les demande) : 43 000 – 46 000 € bruts annuels.
-- **Heure de l'entretien** : 11 h ou 16 h 30, à confirmer.
+- **Ne pas confondre** : l'entretien du 16/12 avec Julien Morel et Sylvana Grabski est un autre rendez-vous. Si ce poste y est aussi abordé, cette fiche te sert pour les deux.
+- **Familiarité** : tu le connais, mais garde un ton professionnel. C'est un entretien, pas un point de stage.
 
 ---
 
-*Questions pour toi : le PDF de la fiche de poste n'est plus accessible dans ma nouvelle session. Si tu me le renvoies, je cale le § 2 mot pour mot sur l'offre. Envoie-moi aussi tes exemples « désaccord » et « erreur », et les chiffres de l'outil 2, pour que je les ajoute.*
+*Questions pour toi : date et heure de l'entretien avec Nicolas Bouchet ? Le PDF de la fiche de poste n'est plus accessible dans ma nouvelle session. Si tu me le renvoies, je cale le § 2 mot pour mot sur l'offre. Envoie-moi aussi tes exemples « désaccord » et « erreur », et les chiffres de l'outil 2, pour que je les ajoute.*
